@@ -1,0 +1,1 @@
+(()=>{function o(o,t,a,n,r,s,u,i){function c(o){return i?o/12:Math.pow(1+o,1/12)-1}n=n||0,r=r||0,s=s||0,u=u||0,i=i||!1;for(var f=c(a),e=0,h=0;h<12*t;h++)e=(e+o)*(1+f);if(n>0&&r>0){f=c(s);for(var v=0;v<12*n;v++){var M=Math.floor(v/12);e=(e-r*Math.pow(1+u,M))*(1+f)}}return e}CustomFunctions.associate("SIPVALUE",o),CustomFunctions.associate("SIPVALUE",o)})();

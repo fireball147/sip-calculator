@@ -1,0 +1,60 @@
+{
+    "allowCustomDataForDataTypeAny": true,
+    "functions": [
+        {
+            "description": "Calculates final corpus for a SIP investment plan.\nPhase 1 accumulates via monthly SIP contributions with compounding.\nPhase 2 (optional) models withdrawals with continued corpus growth.",
+            "id": "SIPVALUE",
+            "name": "SIPVALUE",
+            "parameters": [
+                {
+                    "description": "Monthly investment amount (e.g. 28000)",
+                    "name": "monthlySIP",
+                    "type": "number"
+                },
+                {
+                    "description": "Number of years to invest in Phase 1 (e.g. 10)",
+                    "name": "years",
+                    "type": "number"
+                },
+                {
+                    "description": "Expected annual CAGR as decimal (e.g. 0.12 for 12%)",
+                    "name": "annualCAGR",
+                    "type": "number"
+                },
+                {
+                    "description": "Phase 2 withdrawal duration in years (e.g. 15)",
+                    "name": "withdrawalYears",
+                    "optional": true,
+                    "type": "number"
+                },
+                {
+                    "description": "Starting monthly withdrawal amount (e.g. 28000)",
+                    "name": "monthlyWithdrawal",
+                    "optional": true,
+                    "type": "number"
+                },
+                {
+                    "description": "Phase 2 corpus growth rate as decimal (e.g. 0.10)",
+                    "name": "withdrawalCAGR",
+                    "optional": true,
+                    "type": "number"
+                },
+                {
+                    "description": "Annual withdrawal growth rate as decimal (e.g. 0.05)",
+                    "name": "withdrawalGrowth",
+                    "optional": true,
+                    "type": "number"
+                },
+                {
+                    "description": "FALSE (default) = effective rate ((1+r)^(1/12)-1), TRUE = nominal rate (r/12)",
+                    "name": "useNominal",
+                    "optional": true,
+                    "type": "boolean"
+                }
+            ],
+            "result": {
+                "type": "number"
+            }
+        }
+    ]
+}

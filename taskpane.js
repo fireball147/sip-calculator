@@ -1,0 +1,1 @@
+Office.onReady(function(o){o.host===Office.HostType.Excel&&console.log("SIP Calculator add-in loaded in Excel")});
